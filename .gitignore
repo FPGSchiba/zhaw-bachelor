@@ -25,3 +25,5 @@ data
 *.synctex.gz
 **/saved_models/**
 **/runs/**
+__pycache__/
+.coverage
